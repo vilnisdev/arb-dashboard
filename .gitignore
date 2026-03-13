@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+data/arb.db
+node_modules/
+frontend/dist/
+.venv/
